@@ -7,7 +7,7 @@ export const DataProvider = ({ children }) => {
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
 
-    const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/roles';
+    const API_URL = import.meta.env.VITE_API_URL || 'https://backend-ruby-two-91.vercel.app/api/roles';
 
     useEffect(() => {
         fetchRoles();

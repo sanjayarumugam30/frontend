@@ -11,7 +11,7 @@ const Footer = () => {
         }}>
             <div className="container">
                 <p>&copy; {new Date().getFullYear()} IT Careers. Built for students.</p>
-                <a href="http://localhost:5174" target="_blank" rel="noopener noreferrer" style={{ opacity: 0.3, fontSize: '0.8rem', marginTop: '1rem', display: 'inline-block' }}>Admin Portal</a>
+                <a href="https://admin-murex-nine.vercel.app/" target="_blank" rel="noopener noreferrer" style={{ opacity: 0.3, fontSize: '0.8rem', marginTop: '1rem', display: 'inline-block' }}>Admin Portal</a>
             </div>
         </footer>
     );
