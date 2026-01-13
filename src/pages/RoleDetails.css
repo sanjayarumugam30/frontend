@@ -1,0 +1,150 @@
+.role-header {
+    padding: 120px 0 60px;
+    background: linear-gradient(to bottom, rgba(11, 14, 35, 1) 0%, rgba(11, 14, 35, 0.8) 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.back-link:hover {
+    color: var(--primary-color);
+}
+
+.role-header-content {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.role-icon-large {
+    font-size: 5rem;
+    background: rgba(255, 255, 255, 0.05);
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+}
+
+.role-title-large {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.role-desc-large {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.role-content-area {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 3rem;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.topic-card {
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.topic-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.topic-number {
+    background: rgba(0, 240, 255, 0.1);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.topic-resources {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.topic-resources h4 {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.resource-link {
+    display: block;
+    padding: 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.resource-link:hover {
+    color: var(--secondary-color);
+}
+
+.role-sidebar {
+    padding: 2rem;
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.role-sidebar h3 {
+    margin-bottom: 1rem;
+}
+
+.note-box {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 2rem;
+    font-style: italic;
+    color: var(--text-secondary);
+}
+
+.progress-bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    margin: 0.5rem 0;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: var(--primary-gradient);
+}
+
+.small-text {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+    .role-content-area {
+        grid-template-columns: 1fr;
+    }
+
+    .role-header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
